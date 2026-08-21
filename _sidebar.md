@@ -1,5 +1,8 @@
 - [Home](/)
 
+- **Agentic Patterns**
+  - [Overview](Agentic-Patterns/README.md)
+
 - **APIs**
   - [Overview](APIs/README.md)
 
